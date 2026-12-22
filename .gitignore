@@ -1,0 +1,19 @@
+# ignore runs report
+./Typhlosion_RV32I/runs/
+
+# Editor backup & temp files
+*~
+*.bak
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# HDL simulation & synthesis outputs (ModelSim/Questa, GHDL, Vivado, Quartus)
+work/
+transcript
+vsim.wlf
+*.vcd
+*.ghw
+*.cf
